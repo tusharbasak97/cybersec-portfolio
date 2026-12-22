@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://yourportfolio.dev/sitemap.xml",
+    sitemap: "https://tusharbasak.vercel.app/sitemap.xml",
   };
 }

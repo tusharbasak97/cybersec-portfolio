@@ -112,7 +112,7 @@ export default function Contact() {
                 <div>
                   <p className="text-xs text-[var(--text-secondary)]">Email</p>
                   <p className="text-sm font-medium text-white">
-                    hello@alexcipher.dev
+                    tusharbasak97@gmail.com
                   </p>
                 </div>
               </div>
@@ -136,11 +136,11 @@ export default function Contact() {
               </p>
               <div className="flex flex-wrap gap-2">
                 {[
-                  { icon: FiGithub, href: "https://github.com/alexcipher", color: "var(--text-primary)", label: "GitHub" },
-                  { icon: FiLinkedin, href: "https://linkedin.com/in/alexcipher", color: "var(--accent-cyan)", label: "LinkedIn" },
-                  { icon: FiBox, href: "https://app.hackthebox.com/users/alexcipher", color: "var(--accent-green)", label: "HackTheBox" },
-                  { icon: FiFlag, href: "https://tryhackme.com/p/alexcipher", color: "var(--danger)", label: "TryHackMe" },
-                  { icon: FiMessageCircle, href: "https://discord.com/users/alexcipher", color: "var(--accent-purple)", label: "Discord" },
+                  { icon: FiGithub, href: "https://github.com/tusharbasak97", color: "var(--text-primary)", label: "GitHub" },
+                  { icon: FiLinkedin, href: "https://www.linkedin.com/in/tusharbasak97/", color: "var(--accent-cyan)", label: "LinkedIn" },
+                  { icon: FiFlag, href: "https://tryhackme.com/p/tusharbasak97", color: "var(--danger)", label: "TryHackMe" },
+                  { icon: FiBox, href: "https://tusharbasak.vercel.app/", color: "var(--accent-green)", label: "Portfolio" },
+                  { icon: FiMessageCircle, href: "https://wa.link/pwvy3u", color: "var(--accent-purple)", label: "WhatsApp" },
                 ].map(({ icon: Icon, href, color, label }) => (
                   <a
                     key={href}

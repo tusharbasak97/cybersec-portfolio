@@ -30,17 +30,17 @@ export default function Resume() {
             </div>
 
             <h3 className="mb-2 text-lg font-bold text-white">
-              Alex Cipher — Resume
+              Tushar Basak — Resume
             </h3>
             <p className="mb-6 text-sm text-[#9CA3AF]">
-              Cybersecurity Analyst · Network Engineer · Linux Specialist
+              Cybersecurity Analyst · IT Support Engineer · Full-Stack Builder
             </p>
 
             <div className="mb-6 grid grid-cols-3 gap-3 text-center">
               {[
-                { label: "Experience", value: "5+ yrs" },
-                { label: "Certs", value: "8" },
-                { label: "Projects", value: "30+" },
+                { label: "Experience", value: "3+ yrs" },
+                { label: "Certified", value: "1 Active" },
+                { label: "Projects", value: "22+" },
               ].map((item) => (
                 <div
                   key={item.label}

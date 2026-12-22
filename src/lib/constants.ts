@@ -4,12 +4,12 @@
 
 export const siteConfig = {
   name: "CyberPortfolio",
-  title: "Cybersecurity Analyst | Network Engineer | Linux Specialist",
+  title: "Cybersecurity Analyst | IT Support Engineer | Full-Stack Builder",
   description:
-    "Portfolio of a Cybersecurity Analyst, Network Engineer, and Linux Specialist — showcasing projects, labs, certifications, and expertise in threat hunting, SOC operations, and infrastructure security.",
-  url: "https://yourportfolio.dev",
+    "Portfolio of Tushar Basak (@tusharbasak97) — Cybersecurity Analyst, Technical Consultant, and IT Support Engineer showcasing security tooling, full-stack projects, and defense credentials.",
+  url: "https://tusharbasak.vercel.app/",
   ogImage: "/og.png",
-  author: "Alex Cipher",
+  author: "Tushar Basak",
 };
 
 export interface NavLink {
@@ -33,52 +33,51 @@ export const navLinks: NavLink[] = [
 
 export const heroData = {
   greeting: "Hello, I'm",
-  name: "Alex Cipher",
+  name: "Tushar Basak",
   titles: [
     "Cybersecurity Analyst",
-    "Network Engineer",
-    "Linux Administrator",
-    "SOC Analyst",
-    "Threat Hunter",
-    "Infrastructure Security Engineer",
-    "DevSecOps Enthusiast",
+    "IT Support Engineer",
+    "Technical Consultant",
+    "Linux & Network Enthusiast",
+    "SOC Operations Analyst",
+    "Full-Stack Security Builder",
   ],
   description:
-    "Defending digital infrastructure through proactive threat hunting, network hardening, and security automation. Specializing in SOC operations, incident response, and zero-trust architecture.",
+    "Defending digital infrastructure through proactive threat detection, system hardening, and secure web engineering. MCA graduate and Tata Strive | SAP India cybersecurity trainee.",
   stats: [
-    { label: "Years Experience", value: 5, suffix: "+" },
-    { label: "Projects", value: 30, suffix: "+" },
-    { label: "Labs Built", value: 12, suffix: "" },
-    { label: "CTFs Completed", value: 50, suffix: "+" },
-    { label: "Certifications", value: 8, suffix: "" },
-    { label: "Systems Secured", value: 200, suffix: "+" },
+    { label: "Years Experience", value: 3, suffix: "+" },
+    { label: "Repositories", value: 22, suffix: "+" },
+    { label: "Active Credential", value: 1, suffix: "" },
+    { label: "MCA CGPA", value: 8, suffix: ".92" },
+    { label: "Roadmap Targets", value: 5, suffix: "" },
+    { label: "Endpoints Supported", value: 100, suffix: "+" },
   ],
   resumeUrl: "/resume.pdf",
   socialLinks: {
-    github: "https://github.com/yourusername",
-    linkedin: "https://linkedin.com/in/yourusername",
-    hackthebox: "https://app.hackthebox.com/profile/yourid",
-    tryhackme: "https://tryhackme.com/p/yourusername",
+    github: "https://github.com/tusharbasak97",
+    linkedin: "https://www.linkedin.com/in/tusharbasak97/",
+    hackthebox: "https://tusharbasak.vercel.app/",
+    tryhackme: "https://tryhackme.com/p/tusharbasak97",
   },
 };
 
 export const aboutData = {
   bio: [
-    "I'm a cybersecurity professional with deep expertise in network engineering, Linux administration, and cloud security. My journey began with building home labs and tearing apart network packets — today I defend enterprise infrastructure against sophisticated threats.",
-    "My approach combines Blue Team defense with Red Team awareness, creating a Purple Team mindset. I believe in proactive security: threat hunting, continuous monitoring, and automated incident response.",
-    "When I'm not securing systems, I'm building security tools, contributing to open-source projects, and mentoring the next generation of security professionals.",
+    "I'm Tushar Basak (@tusharbasak97), an MCA Postgraduate (8.92 CGPA, Manipal University Jaipur) and B.Sc Distinction graduate working at the intersection of Cybersecurity Operations, IT Infrastructure Support, and Full-Stack Development.",
+    "Certified through the Tata Strive | SAP India Cybersecurity Trainee program (Sep 2024), I combine practical Linux, networking, and endpoint troubleshooting experience from Secure Life HR Service Private Ltd. with hands-on security engineering.",
+    "Outside daily IT and security operations, I build open-source security utilities like PassG and TodoPomo alongside production full-stack Next.js and client web platforms hosted across GitHub and Vercel.",
   ],
   mission:
-    "To build resilient digital infrastructure through proactive security, continuous monitoring, and knowledge sharing.",
+    "To build resilient digital infrastructure through proactive defense, secure-by-default engineering, and continuous learning.",
   vision:
-    "A world where cybersecurity is embedded in every layer of technology, from code to cloud.",
+    "Reliable, privacy-respecting systems where security telemetry and clean software architecture reinforce one another.",
   timeline: [
-    { year: "2019", title: "Started Cybersecurity Journey", description: "Built first home lab, earned CompTIA Security+" },
-    { year: "2020", title: "Network Engineering", description: "Earned CCNA, deployed enterprise network infrastructure" },
-    { year: "2021", title: "SOC Analyst", description: "Joined a Security Operations Center, deployed SIEM solutions" },
-    { year: "2022", title: "Threat Hunting", description: "Advanced to threat hunting, built detection rules and automation" },
-    { year: "2023", title: "Cloud & DevSecOps", description: "Expanded into cloud security, container security, and DevSecOps" },
-    { year: "2024", title: "Senior Security Engineer", description: "Leading security architecture, zero-trust implementation, and IR" },
+    { year: "2016–2019", title: "B.Sc (68.5% Distinction)", description: "Swami Vivekananda Subharti University, Meerut — Science & Computing Foundations" },
+    { year: "2021–2023", title: "MCA [PG] (8.92 CGPA)", description: "Manipal University Jaipur — Master of Computer Applications" },
+    { year: "2023–2024", title: "Technical Consultant", description: "Secure Life HR Service Private Ltd. (Jan'23 – May'24)" },
+    { year: "Sep 2024", title: "Cybersecurity Trainee", description: "Tata Strive | SAP India — Certified Hands-On Cybersecurity Defense" },
+    { year: "2024–2026", title: "IT Support Engineer (Off-Role)", description: "Secure Life HR Service Private Ltd. (Oct'24 – Aug'26)" },
+    { year: "2026–2027", title: "Security Tooling & Roadmap", description: "Building open-source apps while targeting Security+, eJPT, GSEC, CISSP & OSCP" },
   ],
 };
 
@@ -101,58 +100,52 @@ export const skillsData: SkillCategory[] = [
     category: "Linux",
     icon: "🐧",
     skills: [
-      { name: "Ubuntu / Debian", proficiency: 95, level: "Expert", projects: 15, description: "Server administration, hardening, automation" },
-      { name: "CentOS / RHEL", proficiency: 90, level: "Expert", projects: 10, description: "Enterprise Linux, SELinux, system hardening" },
-      { name: "Arch Linux", proficiency: 80, level: "Advanced", projects: 5, description: "Custom builds, system internals" },
-      { name: "Kali Linux", proficiency: 92, level: "Expert", projects: 20, description: "Penetration testing, security auditing" },
+      { name: "Ubuntu / Debian", proficiency: 92, level: "Expert", projects: 12, description: "Server administration, hardening, automation" },
+      { name: "Kali Linux", proficiency: 90, level: "Expert", projects: 14, description: "Security auditing, labs, TryHackMe workflows" },
+      { name: "CentOS / RHEL", proficiency: 82, level: "Advanced", projects: 6, description: "Enterprise Linux fundamentals and system hygiene" },
+      { name: "Shell & System Internals", proficiency: 88, level: "Advanced", projects: 10, description: "Process monitoring, systemd, troubleshooting" },
     ],
   },
   {
     category: "Networking",
     icon: "🌐",
     skills: [
-      { name: "Cisco IOS", proficiency: 88, level: "Advanced", projects: 8, description: "Routing, switching, ASA firewalls" },
-      { name: "BGP / OSPF", proficiency: 82, level: "Advanced", projects: 6, description: "Dynamic routing protocols" },
-      { name: "VPN / IPSec", proficiency: 90, level: "Expert", projects: 10, description: "Site-to-site, remote access VPNs" },
-      { name: "Firewall Management", proficiency: 92, level: "Expert", projects: 12, description: "pfSense, OPNsense, iptables" },
-      { name: "VLAN / Network Segmentation", proficiency: 88, level: "Advanced", projects: 8, description: "Zero-trust network architecture" },
+      { name: "TCP/IP & DNS", proficiency: 90, level: "Expert", projects: 10, description: "Packet flow diagnostics, troubleshooting, HTTP security" },
+      { name: "Firewall Management", proficiency: 86, level: "Advanced", projects: 8, description: "iptables, UFW, traffic filtering and segmentation" },
+      { name: "VPN / Remote Access", proficiency: 85, level: "Advanced", projects: 6, description: "Secure endpoint connectivity & troubleshooting" },
+      { name: "VLAN & Segmentation", proficiency: 80, level: "Advanced", projects: 5, description: "Network isolation & zero-trust lab concepts" },
     ],
   },
   {
     category: "Security",
     icon: "🛡️",
     skills: [
-      { name: "Wireshark", proficiency: 94, level: "Expert", projects: 18, description: "Packet analysis, traffic inspection" },
-      { name: "Nmap", proficiency: 92, level: "Expert", projects: 15, description: "Network scanning, service enumeration" },
-      { name: "Metasploit", proficiency: 85, level: "Advanced", projects: 10, description: "Exploitation framework, post-exploitation" },
-      { name: "Burp Suite", proficiency: 82, level: "Advanced", projects: 8, description: "Web application security testing" },
-      { name: "Splunk / ELK", proficiency: 90, level: "Expert", projects: 12, description: "SIEM deployment, log analysis" },
-      { name: "Suricata / Snort", proficiency: 88, level: "Advanced", projects: 8, description: "IDS/IPS configuration and tuning" },
-      { name: "Wazuh", proficiency: 86, level: "Advanced", projects: 6, description: "Host-based IDS, compliance monitoring" },
-      { name: "YARA / Sigma", proficiency: 80, level: "Advanced", projects: 5, description: "Malware detection rules, detection engineering" },
+      { name: "Wireshark", proficiency: 90, level: "Expert", projects: 12, description: "Packet inspection, protocol troubleshooting" },
+      { name: "Nmap", proficiency: 90, level: "Expert", projects: 14, description: "Network discovery and port enumeration" },
+      { name: "Burp Suite", proficiency: 82, level: "Advanced", projects: 8, description: "Web request inspection and OWASP testing" },
+      { name: "Splunk / ELK Basics", proficiency: 78, level: "Advanced", projects: 5, description: "Log aggregation and security triage concepts" },
+      { name: "Wazuh / IDS Labs", proficiency: 80, level: "Advanced", projects: 4, description: "Host alerting & compliance experimentation" },
+      { name: "Metasploit", proficiency: 78, level: "Intermediate", projects: 6, description: "Lab vulnerability validation & defense awareness" },
     ],
   },
   {
     category: "Programming",
     icon: "💻",
     skills: [
-      { name: "Python", proficiency: 90, level: "Expert", projects: 20, description: "Security automation, scripting, tool development" },
-      { name: "Bash", proficiency: 92, level: "Expert", projects: 25, description: "System administration, automation scripts" },
-      { name: "PowerShell", proficiency: 78, level: "Advanced", projects: 8, description: "Windows administration, incident response" },
-      { name: "Go", proficiency: 65, level: "Intermediate", projects: 3, description: "Security tooling, network utilities" },
-      { name: "JavaScript / TypeScript", proficiency: 75, level: "Advanced", projects: 6, description: "Web applications, dashboards" },
+      { name: "Python", proficiency: 92, level: "Expert", projects: 15, description: "Security scripting, FastAPI, Streamlit & CLI automation" },
+      { name: "JavaScript / TypeScript", proficiency: 90, level: "Expert", projects: 16, description: "Next.js, React, Express & client web security" },
+      { name: "Bash", proficiency: 88, level: "Advanced", projects: 14, description: "Linux administration and workflow automation" },
+      { name: "SQL / Prisma", proficiency: 84, level: "Advanced", projects: 8, description: "PostgreSQL schemas, SQLite, parameterized queries" },
     ],
   },
   {
-    category: "Cloud & DevOps",
+    category: "Cloud & WebOps",
     icon: "☁️",
     skills: [
-      { name: "AWS", proficiency: 82, level: "Advanced", projects: 8, description: "VPC, IAM, GuardDuty, Security Hub" },
-      { name: "Azure", proficiency: 78, level: "Advanced", projects: 6, description: "Sentinel, Defender, AD" },
-      { name: "Docker", proficiency: 88, level: "Advanced", projects: 12, description: "Containerization, security scanning" },
-      { name: "Kubernetes", proficiency: 75, level: "Advanced", projects: 5, description: "Container orchestration, network policies" },
-      { name: "Terraform", proficiency: 72, level: "Intermediate", projects: 4, description: "Infrastructure as Code, compliance" },
-      { name: "Ansible", proficiency: 80, level: "Advanced", projects: 7, description: "Configuration management, hardening playbooks" },
+      { name: "Vercel & Edge Deployments", proficiency: 90, level: "Expert", projects: 12, description: "Security headers, CSP tuning, serverless builds" },
+      { name: "Docker", proficiency: 82, level: "Advanced", projects: 6, description: "Containerized labs & isolated runtime setups" },
+      { name: "Git & GitHub", proficiency: 94, level: "Expert", projects: 22, description: "Clean commit workflows, GitHub Pages, CI hygiene" },
+      { name: "Cloudflare Turnstile & Auth", proficiency: 84, level: "Advanced", projects: 5, description: "Bot defense, NextAuth/RBAC & API rate limiting" },
     ],
   },
 ];
@@ -171,104 +164,98 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
-    title: "Enterprise SIEM Deployment",
-    description: "Full-scale Splunk SIEM deployment with custom detection rules, dashboards, and automated alerting.",
-    longDescription: "Designed and deployed a comprehensive SIEM solution using Splunk Enterprise.",
-    techStack: ["Splunk", "Python", "Sigma", "Syslog", "REST API"],
-    tags: ["SIEM", "Detection", "Blue Team"],
-    difficulty: "Expert",
-    securityImpact: "Critical",
-    github: "https://github.com/yourusername/siem-deployment",
-  },
-  {
-    title: "SOC Automation Dashboard",
-    description: "Real-time security operations dashboard with automated incident triage and response workflows.",
-    longDescription: "Built a custom SOC dashboard integrating multiple security feeds.",
-    techStack: ["React", "Python", "ELK Stack", "Wazuh", "Docker"],
-    tags: ["SOC", "Automation", "Dashboard"],
+    title: "PassG — Password Generator & Breach Checker",
+    description: "Zero-knowledge password entropy generator with k-anonymity HaveIBeenPwned breach checking and dual UI themes.",
+    longDescription: "Client-side cryptographic password generator and HIBP range-query breach check using Web Crypto CSPRNG.",
+    techStack: ["HTML5", "Tailwind CSS", "JavaScript", "Web Crypto API", "HIBP API"],
+    tags: ["Security", "AppSec", "Privacy"],
     difficulty: "Advanced",
     securityImpact: "High",
-    github: "https://github.com/yourusername/soc-dashboard",
+    github: "https://github.com/tusharbasak97/passG",
+    liveUrl: "https://tusharbasak97.github.io/passG/",
   },
   {
-    title: "Threat Detection Pipeline",
-    description: "Automated threat detection using Suricata IDS with custom rules and ELK Stack visualization.",
-    longDescription: "Deployed Suricata IDS/IPS with 500+ custom rules.",
-    techStack: ["Suricata", "Elasticsearch", "Logstash", "Kibana", "Python"],
-    tags: ["IDS/IPS", "Detection", "Network Security"],
+    title: "Elyvix — Cyberpunk Tech Showcase",
+    description: "Interactive Three.js WebGL sphere showcase built with Next.js, Tailwind CSS v4, and dynamic sitemap/SEO.",
+    longDescription: "Three.js powered cyberpunk hardware & learning experience built for Elyvix / Tushar Basak.",
+    techStack: ["Next.js", "TypeScript", "Three.js", "Tailwind CSS", "SEO"],
+    tags: ["Web", "Three.js", "Architecture"],
     difficulty: "Advanced",
-    securityImpact: "Critical",
-    github: "https://github.com/yourusername/threat-detection",
+    securityImpact: "Medium",
+    github: "https://github.com/tusharbasak97/elyvix",
   },
   {
-    title: "Network Monitoring System",
-    description: "Comprehensive network monitoring with Prometheus, Grafana, and custom alerting rules.",
-    longDescription: "Designed a full network monitoring stack.",
-    techStack: ["Prometheus", "Grafana", "SNMP", "Python", "Docker"],
-    tags: ["Monitoring", "Network", "DevOps"],
+    title: "Main Portfolio — tusharbasak.vercel.app",
+    description: "Production Next.js developer and cybersecurity portfolio showcasing verified credentials, experience, and flagship builds.",
+    longDescription: "Flagship personal website connecting resume downloads, Tata Strive credential PDF, and repository live links.",
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+    tags: ["Portfolio", "Web", "Production"],
+    difficulty: "Advanced",
+    securityImpact: "Medium",
+    github: "https://github.com/tusharbasak97/website",
+    liveUrl: "https://tusharbasak.vercel.app/",
+  },
+  {
+    title: "TodoPomo — Zero-Knowledge Focus PWA",
+    description: "Offline-first focus timer and task tracker with service worker caching and strict client-side storage.",
+    longDescription: "Zero-tracking Pomodoro timer and task list engineered with Service Workers, Wake Lock, and modular vanilla JS.",
+    techStack: ["JavaScript", "PWA", "Service Worker", "CSS3", "LocalStorage"],
+    tags: ["PWA", "Privacy", "Automation"],
     difficulty: "Intermediate",
     securityImpact: "Medium",
-    github: "https://github.com/yourusername/network-monitoring",
+    github: "https://github.com/tusharbasak97/todopomo",
+    liveUrl: "https://tusharbasak97.github.io/todopomo/",
   },
   {
-    title: "Linux Hardening Toolkit",
-    description: "Automated CIS benchmark compliance toolkit for Ubuntu, CentOS, and RHEL servers.",
-    longDescription: "Created an Ansible-based hardening toolkit.",
-    techStack: ["Ansible", "Bash", "Python", "CIS Benchmarks"],
-    tags: ["Hardening", "Compliance", "Linux"],
-    difficulty: "Advanced",
-    securityImpact: "High",
-    github: "https://github.com/yourusername/linux-hardening",
-  },
-  {
-    title: "Home Lab Infrastructure",
-    description: "Enterprise-grade home lab with Proxmox, AD, SIEM, IDS, and full network segmentation.",
-    longDescription: "Built a comprehensive home lab simulating enterprise infrastructure.",
-    techStack: ["Proxmox", "pfSense", "Active Directory", "Splunk", "Wazuh"],
-    tags: ["Home Lab", "Infrastructure", "Virtualization"],
+    title: "Aayu Sanjeevni — Healthcare Platform",
+    description: "Full-stack Next.js healthcare portal with Prisma/PostgreSQL, RBAC admin dashboard, HTML sanitization, and Cloudinary media.",
+    longDescription: "Medical services CMS featuring server-side sanitization, admin auth guards, and optimized asset management.",
+    techStack: ["Next.js", "Prisma", "PostgreSQL", "Resend", "Cloudinary"],
+    tags: ["AppSec", "Full-Stack", "Compliance"],
     difficulty: "Expert",
     securityImpact: "High",
-    github: "https://github.com/yourusername/homelab",
+    github: "https://github.com/tusharbasak97/aayu-sanjeevni",
   },
   {
-    title: "Security Automation Framework",
-    description: "Python-based security automation for vulnerability scanning, reporting, and remediation.",
-    longDescription: "Developed a modular Python framework automating security workflows.",
-    techStack: ["Python", "Docker", "REST APIs", "Nessus", "Jira"],
-    tags: ["Automation", "Python", "Vulnerability Management"],
+    title: "Vayu / Sodhak — Air Purifier E-Commerce",
+    description: "Static-first multi-page product storefront with Express server, dynamic cart drawer, and AQI monitoring concepts.",
+    longDescription: "Full multi-page air purification brand catalog featuring interactive sizing calculators and filter subscription tools.",
+    techStack: ["HTML5", "CSS3", "JavaScript", "Express.js", "JSON-LD"],
+    tags: ["Web", "Full-Stack", "Architecture"],
     difficulty: "Advanced",
-    securityImpact: "High",
-    github: "https://github.com/yourusername/security-automation",
+    securityImpact: "Medium",
+    github: "https://github.com/tusharbasak97/vayu",
   },
   {
-    title: "Malware Analysis Sandbox",
-    description: "Isolated malware analysis environment with automated detonation and behavioral analysis.",
-    longDescription: "Built an isolated malware analysis sandbox.",
-    techStack: ["REMNUX", "FlareVM", "YARA", "Python", "Wireshark"],
-    tags: ["Malware Analysis", "Forensics", "Red Team"],
-    difficulty: "Expert",
-    securityImpact: "Critical",
-    github: "https://github.com/yourusername/malware-sandbox",
+    title: "BVDB — Community Healthcare Directory",
+    description: "Fast single-page blood donor and health directory paired with mobile UPI QR support and optimized JS.",
+    longDescription: "Clean healthcare directory engineered for rapid lookup and low-bandwidth accessibility.",
+    techStack: ["HTML5", "CSS3", "JavaScript", "Responsive UI"],
+    tags: ["Web", "Community"],
+    difficulty: "Intermediate",
+    securityImpact: "Low",
+    github: "https://github.com/tusharbasak97/bvdb",
   },
   {
-    title: "Cloud Security Posture Manager",
-    description: "AWS/Azure security posture monitoring with automated compliance checks and remediation.",
-    longDescription: "Built a cloud security posture management tool.",
-    techStack: ["Python", "AWS SDK", "Azure SDK", "Terraform", "Docker"],
-    tags: ["Cloud Security", "Compliance", "AWS", "Azure"],
-    difficulty: "Advanced",
-    securityImpact: "High",
-    github: "https://github.com/yourusername/cloud-security",
+    title: "BasakPort — Streamlit Security Portfolio",
+    description: "Python Streamlit multi-page interactive portfolio showcasing credentials, technical writing, and contact routing.",
+    longDescription: "Multi-page Streamlit app refactored with cross-platform Pathlib asset resolution and clean dependency specs.",
+    techStack: ["Python", "Streamlit", "Pathlib", "CSS3"],
+    tags: ["Python", "Automation"],
+    difficulty: "Intermediate",
+    securityImpact: "Low",
+    github: "https://github.com/tusharbasak97/basakport",
   },
   {
-    title: "Incident Response Toolkit",
-    description: "Comprehensive IR toolkit with evidence collection, analysis scripts, and reporting templates.",
-    longDescription: "Developed a portable incident response toolkit.",
-    techStack: ["Python", "PowerShell", "Bash", "Volatility", "Velociraptor"],
-    tags: ["Incident Response", "Forensics", "Blue Team"],
-    difficulty: "Expert",
-    securityImpact: "Critical",
-    github: "https://github.com/yourusername/ir-toolkit",
+    title: "Link-in-Bio Dark Hub",
+    description: "Minimalist dark-themed social hub consolidating Vercel portfolio, TryHackMe, Medium, LinkedIn, and GitHub links.",
+    longDescription: "Fast GitHub Pages hub acting as the unified directory across all repositories.",
+    techStack: ["HTML5", "CSS3", "GitHub Pages", "SEO"],
+    tags: ["Web", "Portfolio"],
+    difficulty: "Beginner",
+    securityImpact: "Low",
+    github: "https://github.com/tusharbasak97/link-in-bio-website-dark",
+    liveUrl: "https://tusharbasak97.github.io/link-in-bio-website-dark/",
   },
 ];
 
@@ -282,22 +269,19 @@ export interface Certification {
 }
 
 export const certificationsData: Certification[] = [
-  { name: "CompTIA Security+", issuer: "CompTIA", date: "2020", status: "Completed", color: "oklch(60% 0.20 25)" },
-  { name: "CompTIA Network+", issuer: "CompTIA", date: "2020", status: "Completed", color: "oklch(75% 0.16 75)" },
-  { name: "CompTIA CySA+", issuer: "CompTIA", date: "2021", status: "Completed", color: "oklch(65% 0.20 290)" },
-  { name: "CompTIA PenTest+", issuer: "CompTIA", date: "2022", status: "Completed", color: "oklch(60% 0.20 25)" },
-  { name: "CompTIA Linux+", issuer: "CompTIA", date: "2021", status: "Completed", color: "oklch(72% 0.17 145)" },
-  { name: "CCNA", issuer: "Cisco", date: "2021", status: "Completed", color: "oklch(50% 0.20 260)" },
-  { name: "CCNP Security", issuer: "Cisco", date: "2023", status: "In Progress", color: "oklch(75% 0.15 235)" },
-  { name: "AWS Security Specialty", issuer: "Amazon", date: "2023", status: "Completed", color: "oklch(75% 0.16 75)" },
-  { name: "Azure Security Engineer", issuer: "Microsoft", date: "2024", status: "In Progress", color: "oklch(50% 0.20 260)" },
-  { name: "RHCSA", issuer: "Red Hat", date: "2022", status: "Completed", color: "oklch(60% 0.20 25)" },
-  { name: "CEH", issuer: "EC-Council", date: "2022", status: "Completed", color: "oklch(72% 0.17 145)" },
-  { name: "eJPT", issuer: "INE", date: "2021", status: "Completed", color: "oklch(85% 0.18 155)" },
-  { name: "eCPPT", issuer: "INE", date: "2023", status: "In Progress", color: "oklch(75% 0.15 235)" },
-  { name: "OSCP", issuer: "OffSec", date: "2025", status: "Planned", color: "oklch(65% 0.20 290)" },
-  { name: "OSWE", issuer: "OffSec", date: "2025", status: "Planned", color: "oklch(65% 0.20 290)" },
-  { name: "CISSP", issuer: "ISC²", date: "2026", status: "Planned", color: "oklch(85% 0.18 155)" },
+  {
+    name: "Cybersecurity Trainee",
+    issuer: "Tata Strive | SAP India",
+    date: "Sep 2024",
+    status: "Completed",
+    credentialUrl: "https://tusharbasak.vercel.app/assets/Strive.pdf",
+    color: "oklch(85% 0.18 155)",
+  },
+  { name: "CompTIA Security+", issuer: "CompTIA", date: "2027 Target", status: "Planned", color: "oklch(60% 0.20 25)" },
+  { name: "eJPT", issuer: "INE Security", date: "2027 Target", status: "Planned", color: "oklch(75% 0.15 235)" },
+  { name: "GIAC GSEC", issuer: "SANS / GIAC", date: "2027 Target", status: "Planned", color: "oklch(75% 0.16 75)" },
+  { name: "CISSP", issuer: "ISC²", date: "2027 Target", status: "Planned", color: "oklch(72% 0.17 145)" },
+  { name: "OSCP", issuer: "OffSec", date: "2027 Target", status: "Planned", color: "oklch(65% 0.20 290)" },
 ];
 
 export interface Experience {
@@ -311,56 +295,43 @@ export interface Experience {
 
 export const experienceData: Experience[] = [
   {
-    title: "Senior Security Engineer",
-    company: "Enterprise Corp",
-    period: "2023 — Present",
-    description: "Leading security architecture and zero-trust implementation for a Fortune 500 company.",
+    title: "IT Support Engineer (Project-Based, Off-Role)",
+    company: "Secure Life HR Service Private Ltd.",
+    period: "Oct 2024 — Aug 2026",
+    description:
+      "Delivering enterprise endpoint troubleshooting, OS hardening, access hygiene, and incident escalation for project operations.",
     achievements: [
-      "Designed zero-trust network architecture reducing attack surface by 70%",
-      "Led incident response for 15+ critical security incidents",
-      "Deployed SOAR platform automating 80% of L1 alert triage",
-      "Mentored team of 5 junior security analysts",
+      "Resolved hardware, networking, and workstation security issues across multi-user environments",
+      "Maintained OS patching hygiene, peripheral compliance, and standard endpoint baselines",
+      "Supported onboarding access provisioning and SLA-driven technical issue resolution",
     ],
-    technologies: ["Splunk", "CrowdStrike", "Palo Alto", "AWS", "Terraform"],
+    technologies: ["Linux", "Windows", "Networking", "Endpoint Support", "IT Operations"],
   },
   {
-    title: "SOC Analyst II",
-    company: "SecureOps Inc",
-    period: "2021 — 2023",
-    description: "Threat hunting and advanced detection engineering in a 24/7 Security Operations Center.",
+    title: "Technical Consultant",
+    company: "Secure Life HR Service Private Ltd.",
+    period: "Jan 2023 — May 2024",
+    description:
+      "Provided technical consulting, workflow automation guidance, and infrastructure support for organizational IT operations.",
     achievements: [
-      "Created 200+ custom Sigma detection rules",
-      "Reduced mean time to detect (MTTD) by 45%",
-      "Built automated threat intelligence enrichment pipeline",
-      "Analyzed 10,000+ security alerts monthly",
+      "Audited operational software workflows and advised on reliable tooling improvements",
+      "Assisted engineering and support staff with structured root-cause diagnostics",
+      "Standardized technical documentation and troubleshooting runbooks",
     ],
-    technologies: ["ELK Stack", "Suricata", "YARA", "Python", "Wazuh"],
+    technologies: ["Systems Troubleshooting", "Technical Consulting", "Documentation", "Web Tooling"],
   },
   {
-    title: "Network Security Engineer",
-    company: "NetDefend Solutions",
-    period: "2020 — 2021",
-    description: "Designing and implementing secure network infrastructure for enterprise clients.",
+    title: "Cybersecurity Trainee",
+    company: "Tata Strive | SAP India",
+    period: "Completed Sep 2024",
+    description:
+      "Intensive instructor-led training covering defensive security operations, Linux/network hardening, and web vulnerability assessment.",
     achievements: [
-      "Deployed firewalls and VPN infrastructure for 20+ client sites",
-      "Implemented network segmentation reducing lateral movement risk",
-      "Automated network compliance checks with Python scripting",
-      "Achieved 99.99% network uptime across managed infrastructure",
+      "Completed hands-on modules in packet analysis, Nmap reconnaissance, and OWASP defense",
+      "Practiced log triage workflows and Linux privilege hygiene in simulated lab environments",
+      "Earned verified completion credential issued Sep 07, 2024",
     ],
-    technologies: ["Cisco", "pfSense", "Wireshark", "Ansible", "BGP/OSPF"],
-  },
-  {
-    title: "Junior Systems Administrator",
-    company: "TechStart LLC",
-    period: "2019 — 2020",
-    description: "Linux server administration and infrastructure support.",
-    achievements: [
-      "Managed 50+ Linux servers (Ubuntu, CentOS)",
-      "Implemented automated backup and disaster recovery",
-      "Reduced security vulnerabilities by 60% through hardening",
-      "Built monitoring stack with Prometheus and Grafana",
-    ],
-    technologies: ["Linux", "Docker", "Ansible", "Prometheus", "Bash"],
+    technologies: ["Wireshark", "Nmap", "Kali Linux", "Burp Suite", "SOC Fundamentals"],
   },
 ];
 
@@ -375,20 +346,18 @@ export interface HomelabNode {
 }
 
 export const homelabData: HomelabNode[] = [
-  { id: "router", label: "Edge Router", type: "router", description: "Mikrotik RB4011 — BGP, NAT, QoS", x: 50, y: 10 },
-  { id: "firewall", label: "OPNsense FW", type: "firewall", description: "pfSense/OPNsense — IDS/IPS, VPN", x: 50, y: 25 },
-  { id: "core-switch", label: "Core Switch", type: "switch", description: "Managed L3 Switch — VLANs, Trunk", x: 50, y: 40 },
-  { id: "proxmox1", label: "Proxmox Node 1", type: "server", description: "64GB RAM, 2TB SSD — VMs & CTs", x: 20, y: 55 },
-  { id: "proxmox2", label: "Proxmox Node 2", type: "server", description: "32GB RAM, 1TB SSD — VMs & CTs", x: 50, y: 55 },
-  { id: "nas", label: "TrueNAS", type: "server", description: "NAS — 8TB RAID-Z2", x: 80, y: 55 },
-  { id: "ad", label: "Active Directory", type: "vm", description: "Windows Server 2022 — DC, DNS, DHCP", x: 10, y: 72 },
-  { id: "siem", label: "Splunk SIEM", type: "monitoring", description: "Log aggregation, detection rules", x: 30, y: 72 },
-  { id: "ids", label: "Suricata IDS", type: "monitoring", description: "Network IDS/IPS", x: 50, y: 72 },
-  { id: "wazuh", label: "Wazuh EDR", type: "monitoring", description: "Host-based IDS, FIM", x: 70, y: 72 },
-  { id: "kali", label: "Kali Linux", type: "vm", description: "Penetration testing VM", x: 90, y: 72 },
-  { id: "docker", label: "Docker Swarm", type: "server", description: "Container orchestration", x: 20, y: 88 },
-  { id: "k8s", label: "K8s Cluster", type: "server", description: "3-node Kubernetes", x: 50, y: 88 },
-  { id: "grafana", label: "Grafana Stack", type: "monitoring", description: "Grafana + Prometheus + Loki", x: 80, y: 88 },
+  { id: "router", label: "Edge Gateway", type: "router", description: "NAT, DNS filtering, local segmentation", x: 50, y: 10 },
+  { id: "firewall", label: "pfSense / UFW", type: "firewall", description: "Stateful firewall rules & VLAN policies", x: 50, y: 25 },
+  { id: "core-switch", label: "Virtual Switch", type: "switch", description: "Isolated lab subnet bridging", x: 50, y: 40 },
+  { id: "proxmox1", label: "Linux Host", type: "server", description: "Ubuntu Workstation — Docker & KVM Labs", x: 25, y: 55 },
+  { id: "proxmox2", label: "App Sandbox", type: "server", description: "Isolated test environment for Next.js & APIs", x: 50, y: 55 },
+  { id: "nas", label: "Backup Node", type: "server", description: "Local snapshot & recovery lab", x: 75, y: 55 },
+  { id: "ad", label: "OWASP Lab", type: "vm", description: "Web vulnerability & input sanitization testing", x: 15, y: 72 },
+  { id: "siem", label: "SIEM Lab", type: "monitoring", description: "Log parsing, alert rules & triage practice", x: 38, y: 72 },
+  { id: "ids", label: "Packet Capture", type: "monitoring", description: "Wireshark / tcpdump traffic inspection", x: 62, y: 72 },
+  { id: "kali", label: "Kali Linux VM", type: "vm", description: "Authorized CTF & TryHackMe room host", x: 85, y: 72 },
+  { id: "docker", label: "Docker Compose", type: "server", description: "Isolated PostgreSQL & API containers", x: 30, y: 88 },
+  { id: "grafana", label: "Sysmon / Health", type: "monitoring", description: "Host resource & uptime telemetry", x: 70, y: 88 },
 ];
 
 export const homelabConnections: [string, string][] = [
@@ -401,8 +370,6 @@ export const homelabConnections: [string, string][] = [
   ["proxmox1", "siem"],
   ["proxmox1", "docker"],
   ["proxmox2", "ids"],
-  ["proxmox2", "wazuh"],
-  ["proxmox2", "k8s"],
   ["nas", "kali"],
   ["nas", "grafana"],
 ];
@@ -415,100 +382,94 @@ export interface BlogPost {
   category: string;
   tags: string[];
   slug: string;
+  url: string;
 }
 
 export const blogData: BlogPost[] = [
   {
-    title: "Building a Zero-Trust Network Architecture",
-    excerpt: "A comprehensive guide to implementing zero-trust principles in enterprise networks, from micro-segmentation to identity-aware proxies.",
-    date: "2024-03-15",
-    readTime: "12 min",
-    category: "Network Security",
-    tags: ["Zero Trust", "Architecture", "Network"],
-    slug: "zero-trust-architecture",
+    title: "Password Security Without Leakage: k-Anonymity in PassG",
+    excerpt: "How client-side Web Crypto entropy generation pairs with 5-character SHA-1 prefix queries to check breached passwords safely.",
+    date: "2026-02-10",
+    readTime: "6 min",
+    category: "AppSec",
+    tags: ["Web Crypto", "Privacy", "HIBP"],
+    slug: "k-anonymity-passg",
+    url: "https://medium.com/@tusharbasak97/",
   },
   {
-    title: "Detection Engineering with Sigma Rules",
-    excerpt: "How to write effective Sigma detection rules and deploy them across multiple SIEM platforms for consistent threat detection.",
-    date: "2024-02-28",
+    title: "Hardening Next.js Contact Routes with CSP & Turnstile",
+    excerpt: "Practical lessons configuring Content-Security-Policy frames, server-side rate limiting, and fail-closed mail delivery.",
+    date: "2026-01-22",
     readTime: "8 min",
-    category: "Detection",
-    tags: ["Sigma", "SIEM", "Detection Engineering"],
-    slug: "sigma-rules-guide",
+    category: "Web Security",
+    tags: ["Next.js", "CSP", "Turnstile"],
+    slug: "hardening-nextjs-csp",
+    url: "https://medium.com/@tusharbasak97/",
   },
   {
-    title: "Linux Server Hardening: CIS Benchmark Deep Dive",
-    excerpt: "Step-by-step walkthrough of implementing CIS benchmarks on Ubuntu and RHEL servers with automated compliance checking.",
-    date: "2024-01-20",
-    readTime: "15 min",
+    title: "Linux Troubleshooting Essentials for Support Engineers",
+    excerpt: "Field notes on diagnosing permissions, port bindings, service failures, and network latency cleanly on Ubuntu systems.",
+    date: "2025-11-18",
+    readTime: "7 min",
     category: "Linux",
-    tags: ["Linux", "Hardening", "Compliance"],
-    slug: "linux-hardening-cis",
+    tags: ["Linux", "Troubleshooting", "Operations"],
+    slug: "linux-troubleshooting-essentials",
+    url: "https://medium.com/@tusharbasak97/",
   },
   {
-    title: "Incident Response Playbook: Ransomware",
-    excerpt: "A battle-tested IR playbook for ransomware incidents, covering detection, containment, eradication, and recovery.",
-    date: "2024-01-05",
-    readTime: "10 min",
-    category: "Incident Response",
-    tags: ["IR", "Ransomware", "Blue Team"],
-    slug: "ir-playbook-ransomware",
-  },
-  {
-    title: "Container Security: Docker & Kubernetes",
-    excerpt: "Best practices for securing containerized applications, from image scanning to runtime protection and network policies.",
-    date: "2023-12-10",
-    readTime: "11 min",
-    category: "Cloud Security",
-    tags: ["Docker", "Kubernetes", "Container Security"],
-    slug: "container-security",
+    title: "Packet Inspection Fundamentals with Wireshark & Nmap",
+    excerpt: "Building practical network visibility from TCP handshake inspection to service enumeration in controlled labs.",
+    date: "2024-10-05",
+    readTime: "9 min",
+    category: "Network Security",
+    tags: ["Wireshark", "Nmap", "Blue Team"],
+    slug: "wireshark-nmap-fundamentals",
+    url: "https://medium.com/@tusharbasak97/",
   },
 ];
 
 export const terminalCommands: Record<string, string> = {
   help: `Available commands:
-  help          — Show this help message
-  whoami        — Display profile info
-  skills        — List technical skills
-  projects      — Show recent projects
-  certifications — List certifications
-  contact       — Contact information
-  resume        — Download resume link
-  clear         — Clear terminal
-  neofetch      — System info
-  ifconfig      — Network interfaces
-  ls            — List directory
-  cat about.txt — About me
-  history       — Command history
-  ping          — Ping test
-  ssh           — SSH banner
-  matrix        — Enter the matrix`,
+  help           — Show this help message
+  whoami         — Display Tushar Basak profile info
+  skills         — List technical & security skills
+  projects       — Show repositories under @tusharbasak97
+  certifications — List verified credential & 2027 roadmap
+  contact        — Contact information
+  resume         — Download resume link
+  clear          — Clear terminal
+  neofetch       — System info
+  ifconfig       — Network interfaces
+  ls             — List workspace directory
+  cat about.txt  — About me
+  history        — Sample commands
+  ping           — Ping test
+  ssh            — Security notice
+  matrix         — Enter the matrix`,
 
-  whoami: `┌──────────────────────────────────┐
-│  Alex Cipher                     │
-│  Cybersecurity Analyst           │
-│  Network Engineer                │
-│  Linux Specialist                │
-│                                  │
-│  Location: Cyberspace            │
-│  Status: Available               │
-│  Clearance: Top Secret           │
-└──────────────────────────────────┘`,
+  whoami: `┌──────────────────────────────────────────┐
+│  Tushar Basak (@tusharbasak97)           │
+│  Cybersecurity Analyst | CyberBasak      │
+│  IT Support Engineer · MCA (8.92 CGPA)   │
+│                                          │
+│  Location: India                         │
+│  Status: Available for opportunities     │
+└──────────────────────────────────────────┘`,
 
-  neofetch: `        .-/+oossssoo+/-.           alex@cybersec
+  neofetch: `        .-/+oossssoo+/-.           tushar@cybersec
      \`:+ssssssssssssssssss+:\`       ─────────────────
-   -+ssssssssssssssssssyyssss+-     OS: Kali GNU/Linux
-  .ossssssssssssssssssdMMMNysssso.  Kernel: 6.1.0-kali9
- /ssssssssssshdmmNNmmyNMMMMhssssss/ Uptime: 1337 days
-+ssssssssshmydMMMMMMMNddddyssssssss+Shell: zsh 5.9
+   -+ssssssssssssssssssyyssss+-     OS: Ubuntu / Kali Linux
+  .ossssssssssssssssssdMMMNysssso.  Role: Cybersecurity Analyst
+ /ssssssssssshdmmNNmmyNMMMMhssssss/ Degree: MCA (8.92 CGPA)
++ssssssssshmydMMMMMMMNddddyssssssss+Cert: Tata Strive | SAP India
 /sssssssshNMMMyhhyyyyhmNMMMNhssssssss/
 .ssssssssdMMMNhsssssssssshNMMMdssssssss.
-+sssshhhyNMMNyssssssssssssyNMMMysssssss+CPU: AMD Ryzen 9
-ossyNMMMNyMMhsssssssssssssshmmmhsssssssMemory: 64GB DDR5
-+sssshhhyNMMNyssssssssssssyNMMMysssssss+Disk: 4TB NVMe
++sssshhhyNMMNyssssssssssssyNMMMysssssss+Editor: Neovim / VS Code
+ossyNMMMNyMMhsssssssssssssshmmmhsssssssRepos: 22+ Open Source
++sssshhhyNMMNyssssssssssssyNMMMysssssss+Host: tusharbasak.vercel.app
 .ssssssssdMMMNhsssssssssshNMMMdssssssss.
- /sssssssshNMMMyhhyyyyhdNMMMNhssssssss/ Certs: 8 Active
-  +sssssssssdmydMMMMMMMMddddyssssssss+  Labs: 12 Running
+ /sssssssshNMMMyhhyyyyhdNMMMNhssssssss/ Profile: github.com/tusharbasak97
+  +sssssssssdmydMMMMMMMMddddyssssssss+  THM: tryhackme.com/p/tusharbasak97
    /ssssssssssshdmNNNNmyNMMMMhssssss/
     .ossssssssssssssssssdMMMNysssso.
       -+sssssssssssssssssyyyssss+-
@@ -517,94 +478,67 @@ ossyNMMMNyMMhsssssssssssssshmmmhsssssssMemory: 64GB DDR5
 
   ifconfig: `eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet 10.0.0.100  netmask 255.255.255.0  broadcast 10.0.0.255
-        ether de:ad:be:ef:ca:fe  txqueuelen 1000
-        RX packets 1337420  bytes 42069000 (42.0 GB)
-        TX packets 900000  bytes 31337000 (31.3 GB)
+        txqueuelen 1000  (Ethernet)
 
 wg0: flags=209<UP,POINTOPOINT,RUNNING,NOARP>  mtu 1420
-        inet 10.13.37.1  netmask 255.255.255.0
-        RX packets 420420  bytes 13371337 (13.3 GB)`,
+        inet 10.13.37.1  netmask 255.255.255.0`,
 
   "ip addr": `1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536
     inet 127.0.0.1/8 scope host lo
 2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500
-    inet 10.0.0.100/24 brd 10.0.0.255 scope global eth0
-3: wg0: <POINTOPOINT,NOARP,UP,LOWER_UP> mtu 1420
-    inet 10.13.37.1/24 scope global wg0
-4: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500
-    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0`,
+    inet 10.0.0.100/24 brd 10.0.0.255 scope global eth0`,
 
-  ls: `drwxr-xr-x  about.txt
+  ls: `-rw-r--r--  about.txt
 drwxr-xr-x  projects/
 drwxr-xr-x  certifications/
 drwxr-xr-x  skills/
 drwxr-xr-x  homelab/
 -rw-r--r--  resume.pdf
--rw-r--r--  contact.txt
--rw-r--r--  .bash_history`,
+-rw-r--r--  contact.txt`,
 
   "cat about.txt": `═══════════════════════════════════════════
-  Cybersecurity Professional & Linux Enthusiast
+  Tushar Basak — Cybersecurity & Web Dev
 ═══════════════════════════════════════════
 
-I'm a passionate cybersecurity analyst with deep expertise
-in network engineering, Linux administration, and cloud
-security. My mission is to build resilient digital
-infrastructure through proactive security.
+MCA Postgraduate (Manipal University Jaipur, 8.92 CGPA)
+and B.Sc Distinction graduate combining IT infrastructure
+experience with hands-on cybersecurity defense.
 
-Specializations:
-  → Threat Hunting & Detection Engineering
-  → SOC Operations & Incident Response
-  → Network Architecture & Segmentation
-  → Linux Server Hardening
-  → Cloud Security (AWS/Azure)
-  → Security Automation & DevSecOps`,
+Credentials:
+  → Cybersecurity Trainee — Tata Strive | SAP India (Sep 2024)
+  → 2027 Roadmap: Security+, eJPT, GSEC, CISSP, OSCP`,
 
-  ping: `PING cybersec.portfolio (10.0.0.100) 56(84) bytes of data.
+  ping: `PING tusharbasak.vercel.app (10.0.0.100) 56(84) bytes of data.
 64 bytes from 10.0.0.100: icmp_seq=1 ttl=64 time=0.042 ms
 64 bytes from 10.0.0.100: icmp_seq=2 ttl=64 time=0.038 ms
-64 bytes from 10.0.0.100: icmp_seq=3 ttl=64 time=0.035 ms
---- cybersec.portfolio ping statistics ---
-3 packets transmitted, 3 received, 0% packet loss`,
+--- tusharbasak.vercel.app ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss`,
 
   ssh: `╔══════════════════════════════════════════╗
-║                                          ║
-║  ⚠  AUTHORIZED ACCESS ONLY  ⚠           ║
-║                                          ║
-║  This system is monitored.               ║
-║  Unauthorized access will be             ║
-║  prosecuted to the full extent           ║
-║  of the law.                             ║
-║                                          ║
-╚══════════════════════════════════════════╝
-Connection established. Welcome, operator.`,
+║  Authorized Portfolio Terminal Session   ║
+║  User: tushar@cybersec (@tusharbasak97)  ║
+╚══════════════════════════════════════════╝`,
 
   contact: `┌─── Contact Information ────────────────┐
 │                                        │
-│  📧 Email:    hello@alexcipher.dev     │
-│  🔗 LinkedIn: /in/alexcipher           │
-│  🐙 GitHub:   /alexcipher              │
-│  🎯 HTB:      /profile/alexcipher      │
-│  💬 Discord:  alexcipher#0001          │
+│  📧 Email:    tusharbasak97@gmail.com  │
+│  🔗 LinkedIn: /in/tusharbasak97        │
+│  🐙 GitHub:   /tusharbasak97           │
+│  🎯 THM:      /p/tusharbasak97         │
+│  🌐 Web:      tusharbasak.vercel.app   │
 │                                        │
 │  Status: Open to opportunities         │
 └────────────────────────────────────────┘`,
 
   resume: `📄 Resume available for download at:
    → /resume.pdf
-
-Type 'contact' for contact information.`,
+   → https://tusharbasak.vercel.app/assets/resume.pdf`,
 
   history: `  1  nmap -sV -sC 10.0.0.0/24
   2  sudo tcpdump -i eth0 -nn
-  3  grep -r "CRITICAL" /var/log/suricata/
-  4  python3 detect_anomaly.py --live
-  5  ansible-playbook hardening.yml
-  6  kubectl get pods -n security
-  7  docker ps --format "table {{.Names}}\\t{{.Status}}"
-  8  splunk search "index=main sourcetype=syslog FAILED"
-  9  cat /etc/shadow
-  10 sudo wazuh-control status`,
+  3  python3 -m py_compile app.py
+  4  git status
+  5  npm run lint`,
 
   matrix: `Wake up, Neo...
 The Matrix has you...
@@ -614,55 +548,45 @@ Follow the white rabbit.
 
   skills: `┌─── Technical Skills ───────────────────┐
 │                                        │
-│  🛡️  Security   ████████████████░░ 92% │
-│  🌐  Networking ███████████████░░░ 88% │
-│  🐧  Linux      ████████████████░░ 95% │
-│  💻  Python     ████████████████░░ 90% │
-│  ☁️  Cloud      ██████████████░░░░ 82% │
-│  🐳  Docker     ███████████████░░░ 88% │
-│  ⚙️  Automation ██████████████░░░░ 85% │
-│  📊  SIEM       ████████████████░░ 90% │
+│  🐍  Python     █████████████████░ 92% │
+│  🌐  JS / Next  ████████████████░░ 90% │
+│  🐧  Linux      █████████████████░ 92% │
+│  🛡️  Security   ████████████████░░ 88% │
+│  🔍  Wireshark  ████████████████░░ 90% │
+│  ⚙️  Bash/Git   █████████████████░ 90% │
 │                                        │
 └────────────────────────────────────────┘`,
 
-  projects: `┌─── Recent Projects ────────────────────┐
-│                                        │
-│  [01] Enterprise SIEM Deployment       │
-│  [02] SOC Automation Dashboard         │
-│  [03] Threat Detection Pipeline        │
-│  [04] Linux Hardening Toolkit          │
-│  [05] Malware Analysis Sandbox         │
-│  [06] Cloud Security Posture Manager   │
-│  [07] Incident Response Toolkit        │
-│  [08] Home Lab Infrastructure          │
-│                                        │
-└────────────────────────────────────────┘`,
+  projects: `┌─── Selected Repositories (@tusharbasak97) ──┐
+│                                              │
+│  [01] PassG — Entropy & HIBP Checker         │
+│  [02] Elyvix — Three.js Cyberpunk Showcase   │
+│  [03] Website — tusharbasak.vercel.app       │
+│  [04] TodoPomo — Zero-Knowledge Focus PWA    │
+│  [05] Aayu Sanjeevni — Healthcare Portal     │
+│  [06] Vayu / Sodhak — Purifier Storefront    │
+│                                              │
+└──────────────────────────────────────────────┘`,
 
-  certifications: `┌─── Certifications ─────────────────────┐
-│                                        │
-│  ✅ CompTIA Security+     [2020]       │
-│  ✅ CompTIA Network+      [2020]       │
-│  ✅ CompTIA CySA+         [2021]       │
-│  ✅ CompTIA Linux+        [2021]       │
-│  ✅ CCNA                  [2021]       │
-│  ✅ CEH                   [2022]       │
-│  ✅ RHCSA                 [2022]       │
-│  ✅ AWS Security          [2023]       │
-│  🔄 CCNP Security        [In Progress]│
-│  🔄 Azure Security       [In Progress]│
-│  📋 OSCP                  [Planned]    │
-│  📋 CISSP                 [Planned]    │
-│                                        │
-└────────────────────────────────────────┘`,
+  certifications: `┌─── Credentials & 2027 Roadmap ─────────────┐
+│                                            │
+│  ✅ Tata Strive | SAP India  [Sep 2024]    │
+│  📋 CompTIA Security+        [2027 Target] │
+│  📋 eJPT                     [2027 Target] │
+│  📋 GIAC GSEC                [2027 Target] │
+│  📋 CISSP                    [2027 Target] │
+│  📋 OSCP                     [2027 Target] │
+│                                            │
+└────────────────────────────────────────────┘`,
 };
 
 export const socialLinks = [
-  { name: "GitHub", url: "https://github.com/yourusername", icon: "github" },
-  { name: "LinkedIn", url: "https://linkedin.com/in/yourusername", icon: "linkedin" },
-  { name: "HackTheBox", url: "https://app.hackthebox.com/profile/yourid", icon: "hackthebox" },
-  { name: "TryHackMe", url: "https://tryhackme.com/p/yourusername", icon: "tryhackme" },
-  { name: "Discord", url: "https://discord.com/users/yourid", icon: "discord" },
-  { name: "Email", url: "mailto:hello@alexcipher.dev", icon: "email" },
+  { name: "GitHub", url: "https://github.com/tusharbasak97", icon: "github" },
+  { name: "LinkedIn", url: "https://www.linkedin.com/in/tusharbasak97/", icon: "linkedin" },
+  { name: "TryHackMe", url: "https://tryhackme.com/p/tusharbasak97", icon: "tryhackme" },
+  { name: "Medium", url: "https://medium.com/@tusharbasak97/", icon: "medium" },
+  { name: "Portfolio", url: "https://tusharbasak.vercel.app/", icon: "globe" },
+  { name: "Email", url: "mailto:tusharbasak97@gmail.com", icon: "email" },
 ];
 
 export const securityQuotes = [
@@ -683,38 +607,36 @@ export interface Achievement {
 }
 
 export const achievementsData: Achievement[] = [
-  { title: "CTF Competitions", description: "Top 5% in multiple CTF events including PicoCTF, HackTheBox, and TryHackMe competitions.", icon: "🏆", metric: "50+ Completed", color: "oklch(75% 0.16 75)" },
-  { title: "Bug Bounties", description: "Discovered and responsibly disclosed critical vulnerabilities in web applications and APIs.", icon: "🐛", metric: "12 Accepted", color: "oklch(60% 0.20 25)" },
-  { title: "Open Source", description: "Active contributor to security tools including Sigma rules, YARA signatures, and detection scripts.", icon: "🌐", metric: "30+ PRs", color: "oklch(85% 0.18 155)" },
-  { title: "Security Articles", description: "Published technical articles on threat hunting, detection engineering, and incident response.", icon: "📝", metric: "25 Published", color: "oklch(75% 0.15 235)" },
-  { title: "Speaking Events", description: "Presented at local security meetups and internal conferences on SOC operations and automation.", icon: "🎤", metric: "8 Talks", color: "oklch(65% 0.20 290)" },
-  { title: "Mentorship", description: "Mentored junior analysts and interns, guiding them through SOC operations and career development.", icon: "🎓", metric: "15 Mentees", color: "oklch(72% 0.17 145)" },
-  { title: "HackTheBox Rank", description: "Achieved Pro Hacker rank on HackTheBox with 40+ machines pwned and active challenge participation.", icon: "💀", metric: "Pro Hacker", color: "oklch(88% 0.18 135)" },
-  { title: "TryHackMe Streak", description: "Maintained a 200+ day learning streak on TryHackMe completing rooms across all difficulty levels.", icon: "🔥", metric: "200+ Day Streak", color: "oklch(70% 0.16 20)" },
+  { title: "MCA Distinction", description: "Graduated Master of Computer Applications from Manipal University Jaipur with strong academic standing.", icon: "🎓", metric: "8.92 CGPA", color: "oklch(85% 0.18 155)" },
+  { title: "Tata Strive Certified", description: "Completed structured Cybersecurity Trainee program backed by Tata Strive and SAP India (Sep 2024).", icon: "🛡️", metric: "Sep 2024", color: "oklch(75% 0.15 235)" },
+  { title: "Open Source Suite", description: "Authored and maintained 22+ public web, cybersecurity, and Python repositories under @tusharbasak97.", icon: "🌐", metric: "22+ Repos", color: "oklch(72% 0.17 145)" },
+  { title: "IT Operations Experience", description: "Hands-on experience across Technical Consulting and IT Support Engineering at Secure Life HR Service Pvt. Ltd.", icon: "💼", metric: "3+ Years", color: "oklch(75% 0.16 75)" },
+  { title: "B.Sc Distinction", description: "Completed Bachelor of Science at Swami Vivekananda Subharti University, Meerut with Distinction.", icon: "📚", metric: "68.5%", color: "oklch(65% 0.20 290)" },
+  { title: "Technical Writing", description: "Sharing engineering walkthroughs, defensive setups, and cybersecurity insights on Medium.", icon: "📝", metric: "Medium", color: "oklch(75% 0.15 235)" },
+  { title: "TryHackMe Practice", description: "Active defensive and offensive hands-on room completion at tryhackme.com/p/tusharbasak97.", icon: "🔥", metric: "Active Labs", color: "oklch(60% 0.20 25)" },
+  { title: "Full-Stack Hardening", description: "Implemented fail-closed server validation, HTML sanitization, CSP tuning, and k-anonymity lookup tools.", icon: "🔒", metric: "AppSec Focus", color: "oklch(88% 0.18 135)" },
 ];
 
-// ── GitHub Mock Stats ────────────────────
+// ── GitHub Overview Data ─────────────────
 export const githubStatsData = {
-  username: "alexcipher",
-  totalRepos: 42,
-  totalStars: 256,
-  totalCommits: 1847,
-  followers: 128,
+  username: "tusharbasak97",
+  totalRepos: 22,
+  totalStars: 15,
+  totalCommits: 450,
+  followers: 10,
   languages: [
-    { name: "Python", percentage: 38, color: "oklch(55% 0.10 250)" },
-    { name: "Bash", percentage: 22, color: "oklch(82% 0.15 130)" },
-    { name: "TypeScript", percentage: 15, color: "oklch(58% 0.14 260)" },
-    { name: "Go", percentage: 10, color: "oklch(70% 0.12 230)" },
-    { name: "PowerShell", percentage: 8, color: "oklch(30% 0.08 260)" },
-    { name: "Other", percentage: 7, color: "oklch(70% 0.01 270)" },
+    { name: "TypeScript / JS", percentage: 44, color: "oklch(58% 0.14 260)" },
+    { name: "Python", percentage: 26, color: "oklch(55% 0.10 250)" },
+    { name: "HTML / CSS", percentage: 20, color: "oklch(52% 0.18 25)" },
+    { name: "Bash / SQL", percentage: 10, color: "oklch(82% 0.15 130)" },
   ],
   pinnedRepos: [
-    { name: "siem-automation", description: "Automated SIEM deployment and configuration toolkit", stars: 48, forks: 12, language: "Python", languageColor: "oklch(55% 0.10 250)" },
-    { name: "sigma-rules-collection", description: "Custom Sigma detection rules for advanced threats", stars: 92, forks: 34, language: "YAML", languageColor: "oklch(52% 0.18 25)" },
-    { name: "linux-hardening-scripts", description: "CIS benchmark compliance automation scripts", stars: 36, forks: 8, language: "Bash", languageColor: "oklch(82% 0.15 130)" },
-    { name: "network-monitor", description: "Real-time network traffic analysis and alerting", stars: 24, forks: 6, language: "Go", languageColor: "oklch(70% 0.12 230)" },
-    { name: "ir-toolkit", description: "Portable incident response evidence collection", stars: 31, forks: 11, language: "Python", languageColor: "oklch(55% 0.10 250)" },
-    { name: "cloud-security-scanner", description: "AWS/Azure security posture assessment tool", stars: 25, forks: 7, language: "TypeScript", languageColor: "oklch(58% 0.14 260)" },
+    { name: "website", description: "Canonical personal developer & cybersecurity portfolio on Vercel", stars: 5, forks: 1, language: "TypeScript", languageColor: "oklch(58% 0.14 260)" },
+    { name: "passG", description: "Zero-knowledge password entropy & HIBP k-anonymity breach checker", stars: 4, forks: 1, language: "JavaScript", languageColor: "oklch(75% 0.16 75)" },
+    { name: "elyvix", description: "Interactive Three.js cyberpunk showcase & telemetry landing app", stars: 3, forks: 0, language: "TypeScript", languageColor: "oklch(58% 0.14 260)" },
+    { name: "todopomo", description: "Offline-first focus & Pomodoro PWA with dark-mode persistence", stars: 2, forks: 0, language: "JavaScript", languageColor: "oklch(75% 0.16 75)" },
+    { name: "aayu-sanjeevni", description: "Full-stack Next.js healthcare portal with Prisma & sanitized CMS", stars: 2, forks: 0, language: "TypeScript", languageColor: "oklch(58% 0.14 260)" },
+    { name: "cybersec-portfolio", description: "Interactive dark terminal & SOC visualization security portfolio", stars: 2, forks: 0, language: "TypeScript", languageColor: "oklch(58% 0.14 260)" },
   ],
   contributionData: [
     4, 2, 5, 3, 0, 1, 6, 3, 7, 2, 4, 5, 1, 0,
@@ -733,22 +655,12 @@ export interface CertTimelineItem {
 }
 
 export const certTimelineData: CertTimelineItem[] = [
-  { name: "CompTIA Security+", status: "Completed", year: "2020", color: "oklch(60% 0.20 25)" },
-  { name: "CompTIA Network+", status: "Completed", year: "2020", color: "oklch(75% 0.16 75)" },
-  { name: "CCNA", status: "Completed", year: "2021", color: "oklch(50% 0.20 260)" },
-  { name: "CompTIA CySA+", status: "Completed", year: "2021", color: "oklch(65% 0.20 290)" },
-  { name: "CompTIA Linux+", status: "Completed", year: "2021", color: "oklch(72% 0.17 145)" },
-  { name: "eJPT", status: "Completed", year: "2021", color: "oklch(85% 0.18 155)" },
-  { name: "CEH", status: "Completed", year: "2022", color: "oklch(72% 0.17 145)" },
-  { name: "RHCSA", status: "Completed", year: "2022", color: "oklch(60% 0.20 25)" },
-  { name: "CompTIA PenTest+", status: "Completed", year: "2022", color: "oklch(60% 0.20 25)" },
-  { name: "AWS Security", status: "Completed", year: "2023", color: "oklch(75% 0.16 75)" },
-  { name: "CCNP Security", status: "In Progress", year: "2024", color: "oklch(75% 0.15 235)" },
-  { name: "eCPPT", status: "In Progress", year: "2024", color: "oklch(75% 0.15 235)" },
-  { name: "Azure Security", status: "In Progress", year: "2024", color: "oklch(50% 0.20 260)" },
-  { name: "OSCP", status: "Planned", year: "2025", color: "oklch(65% 0.20 290)" },
-  { name: "OSWE", status: "Planned", year: "2025", color: "oklch(65% 0.20 290)" },
-  { name: "CISSP", status: "Planned", year: "2026", color: "oklch(85% 0.18 155)" },
+  { name: "Tata Strive | SAP India (Cybersecurity)", status: "Completed", year: "2024", color: "oklch(85% 0.18 155)" },
+  { name: "CompTIA Security+", status: "Planned", year: "2027", color: "oklch(60% 0.20 25)" },
+  { name: "eJPT", status: "Planned", year: "2027", color: "oklch(75% 0.15 235)" },
+  { name: "GIAC GSEC", status: "Planned", year: "2027", color: "oklch(75% 0.16 75)" },
+  { name: "CISSP", status: "Planned", year: "2027", color: "oklch(72% 0.17 145)" },
+  { name: "OSCP", status: "Planned", year: "2027", color: "oklch(65% 0.20 290)" },
 ];
 
 // ── Network Visualization ────────────────
@@ -816,4 +728,3 @@ export const keyboardShortcuts = [
   { keys: ["g", "x"], label: "Go to Contact", action: "#contact" },
   { keys: ["?"], label: "Show Shortcuts", action: "shortcuts" },
 ];
-

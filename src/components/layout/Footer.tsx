@@ -37,9 +37,9 @@ export default function Footer() {
           {/* Social */}
           <div className="flex items-center gap-3">
             {[
-              { icon: FiGithub, href: "https://github.com/yourusername" },
-              { icon: FiLinkedin, href: "https://linkedin.com/in/yourusername" },
-              { icon: FiMail, href: "mailto:hello@alexcipher.dev" },
+              { icon: FiGithub, href: "https://github.com/tusharbasak97" },
+              { icon: FiLinkedin, href: "https://www.linkedin.com/in/tusharbasak97/" },
+              { icon: FiMail, href: "mailto:tusharbasak97@gmail.com" },
             ].map(({ icon: Icon, href }) => (
               <a
                 key={href}
@@ -57,7 +57,7 @@ export default function Footer() {
         {/* Copyright */}
         <div className="mt-8 border-t border-white/[0.04] pt-6 text-center">
           <p className="text-xs text-[#9CA3AF]/40 font-mono">
-            © {new Date().getFullYear()} Alex Cipher. Secured with 🛡️ &amp; ☕
+            © {new Date().getFullYear()} Tushar Basak. Secured with 🛡️ &amp; ☕
           </p>
         </div>
       </div>

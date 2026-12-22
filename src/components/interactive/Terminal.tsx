@@ -119,7 +119,7 @@ export default function Terminal() {
               <span className="h-3 w-3 rounded-full bg-[#22C55E]" />
             </div>
             <span className="flex-1 text-center font-mono text-xs text-[#9CA3AF]">
-              alex@cybersec:~
+              tushar@cybersec:~
             </span>
           </div>
 
@@ -132,7 +132,7 @@ export default function Terminal() {
               <div key={i} className="mb-1">
                 {line.type === "input" ? (
                   <div className="flex items-center gap-2">
-                    <span className="text-[#00FF9D]">alex@cybersec</span>
+                    <span className="text-[#00FF9D]">tushar@cybersec</span>
                     <span className="text-[#9CA3AF]">:</span>
                     <span className="text-[#00D4FF]">~</span>
                     <span className="text-[#9CA3AF]">$</span>
@@ -148,7 +148,7 @@ export default function Terminal() {
 
             {/* Input line */}
             <div className="flex items-center gap-2">
-              <span className="text-[#00FF9D]">alex@cybersec</span>
+              <span className="text-[#00FF9D]">tushar@cybersec</span>
               <span className="text-[#9CA3AF]">:</span>
               <span className="text-[#00D4FF]">~</span>
               <span className="text-[#9CA3AF]">$</span>

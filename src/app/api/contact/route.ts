@@ -1,8 +1,7 @@
 import { NextResponse } from "next/server";
-import crypto from "crypto";
 
 // Basic in-memory rate limiter for the API route.
-// In a real production deployment, you should use Redis (Upstash) or a DB.
+// For multi-instance deployments, swap for Redis (Upstash) or a database.
 const rateLimitMap = new Map<string, { count: number; expiresAt: number }>();
 
 const RATE_LIMIT = 3; // Max requests
@@ -29,9 +28,7 @@ export async function POST(req: Request) {
   try {
     // 1. Rate Limiting Check
     const ip = req.headers.get("x-forwarded-for") || "unknown_ip";
-    const isAllowed = checkRateLimit(ip);
-
-    if (!isAllowed) {
+    if (!checkRateLimit(ip)) {
       return NextResponse.json(
         { error: "Too many requests. Please try again later." },
         { status: 429 }
@@ -40,22 +37,33 @@ export async function POST(req: Request) {
 
     // 2. Parse Request Body
     const body = await req.json();
-    const { name, email, subject, message, turnstileToken } = body;
+    const { name, email, subject, message, turnstileToken } = body ?? {};
 
-    // 3. Validation
-    if (!name || !email || !message || !turnstileToken) {
+    // 3. Field Validation
+    if (
+      typeof name !== "string" ||
+      !name.trim() ||
+      typeof email !== "string" ||
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim()) ||
+      typeof message !== "string" ||
+      !message.trim()
+    ) {
       return NextResponse.json(
-        { error: "Missing required fields." },
+        { error: "Please provide a valid name, email, and message." },
         { status: 400 }
       );
     }
 
-    // 4. Cloudflare Turnstile Verification
-    // The secret key should be stored in environment variables.
-    // For demo purposes, we will mock the verification if the secret is missing.
+    // 4. Cloudflare Turnstile Verification (enforced whenever TURNSTILE_SECRET_KEY is configured)
     const secretKey = process.env.TURNSTILE_SECRET_KEY;
-    
     if (secretKey) {
+      if (typeof turnstileToken !== "string" || !turnstileToken.trim()) {
+        return NextResponse.json(
+          { error: "Security verification token is required." },
+          { status: 400 }
+        );
+      }
+
       const verifyEndpoint = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
       const res = await fetch(verifyEndpoint, {
         method: "POST",
@@ -72,14 +80,50 @@ export async function POST(req: Request) {
           { status: 403 }
         );
       }
-    } else {
-      // Dummy mock delay for development without keys
-      await new Promise((resolve) => setTimeout(resolve, 500));
     }
 
-    // 5. Success (Mock Email Sending)
-    // Here you would integrate with Resend, SendGrid, Amazon SES, etc.
-    
+    // 5. Deliver via Resend when RESEND_API_KEY is configured
+    const resendKey = process.env.RESEND_API_KEY;
+    if (!resendKey) {
+      return NextResponse.json(
+        {
+          error:
+            "Contact delivery is not configured yet. Please email tusharbasak97@gmail.com directly.",
+        },
+        { status: 503 }
+      );
+    }
+
+    const fromEmail = process.env.CONTACT_FROM_EMAIL || "Portfolio Contact <onboarding@resend.dev>";
+    const toEmail = process.env.CONTACT_TO_EMAIL || "tusharbasak97@gmail.com";
+    const emailSubject =
+      typeof subject === "string" && subject.trim()
+        ? `[Portfolio] ${subject.trim()}`
+        : `[Portfolio] Message from ${name.trim()}`;
+
+    const mailRes = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${resendKey}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        from: fromEmail,
+        to: [toEmail],
+        reply_to: email.trim(),
+        subject: emailSubject,
+        text: `From: ${name.trim()} <${email.trim()}>\nSubject: ${subject?.trim() || "(none)"}\n\n${message.trim()}`,
+      }),
+    });
+
+    if (!mailRes.ok) {
+      console.error("Resend delivery failed:", await mailRes.text());
+      return NextResponse.json(
+        { error: "Failed to deliver message. Please try again later." },
+        { status: 502 }
+      );
+    }
+
     return NextResponse.json(
       { message: "Message sent successfully!" },
       { status: 200 }

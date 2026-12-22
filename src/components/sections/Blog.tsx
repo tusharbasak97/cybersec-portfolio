@@ -53,38 +53,45 @@ export default function Blog() {
               viewport={{ once: true }}
               transition={{ delay: i * 0.05 }}
             >
-              <GlowCard className="group flex h-full flex-col p-6">
-                {/* Category & date */}
-                <div className="mb-3 flex items-center justify-between">
-                  <Badge variant="info">{post.category}</Badge>
-                  <span className="font-mono text-[10px] text-[#9CA3AF]/50">
-                    {new Date(post.date).toLocaleDateString("en-US", {
-                      month: "short",
-                      day: "numeric",
-                      year: "numeric",
-                    })}
-                  </span>
-                </div>
-
-                <h3 className="mb-2 text-base font-bold text-white transition-colors group-hover:text-[#00FF9D]">
-                  {post.title}
-                </h3>
-
-                <p className="mb-4 flex-1 text-sm text-[#9CA3AF] leading-relaxed">
-                  {post.excerpt}
-                </p>
-
-                <div className="flex items-center justify-between border-t border-white/[0.06] pt-4">
-                  <div className="flex items-center gap-1.5 text-xs text-[#9CA3AF]/60">
-                    <FiClock className="h-3 w-3" />
-                    {post.readTime}
+              <a
+                href={post.url || "https://medium.com/@tusharbasak97/"}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block h-full focus:outline-none"
+              >
+                <GlowCard className="group flex h-full flex-col p-6">
+                  {/* Category & date */}
+                  <div className="mb-3 flex items-center justify-between">
+                    <Badge variant="info">{post.category}</Badge>
+                    <span className="font-mono text-[10px] text-[#9CA3AF]/50">
+                      {new Date(post.date).toLocaleDateString("en-US", {
+                        month: "short",
+                        day: "numeric",
+                        year: "numeric",
+                      })}
+                    </span>
                   </div>
-                  <span className="flex items-center gap-1 text-xs font-medium text-[#00FF9D] opacity-0 transition-opacity group-hover:opacity-100">
-                    Read More
-                    <FiArrowRight className="h-3 w-3" />
-                  </span>
-                </div>
-              </GlowCard>
+
+                  <h3 className="mb-2 text-base font-bold text-white transition-colors group-hover:text-[#00FF9D]">
+                    {post.title}
+                  </h3>
+
+                  <p className="mb-4 flex-1 text-sm text-[#9CA3AF] leading-relaxed">
+                    {post.excerpt}
+                  </p>
+
+                  <div className="flex items-center justify-between border-t border-white/[0.06] pt-4">
+                    <div className="flex items-center gap-1.5 text-xs text-[#9CA3AF]/60">
+                      <FiClock className="h-3 w-3" />
+                      {post.readTime}
+                    </div>
+                    <span className="flex items-center gap-1 text-xs font-medium text-[#00FF9D] opacity-75 transition-opacity group-hover:opacity-100">
+                      Read More
+                      <FiArrowRight className="h-3 w-3" />
+                    </span>
+                  </div>
+                </GlowCard>
+              </a>
             </motion.div>
           ))}
         </div>

@@ -26,7 +26,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Alex Cipher | Cybersecurity Analyst · Network Engineer · Linux Specialist",
+  metadataBase: new URL("https://tusharbasak.vercel.app"),
+  title: "Tushar Basak | Cybersecurity Analyst · IT Support Engineer · Full-Stack Builder",
   description:
     "Portfolio of a Cybersecurity Analyst, Network Engineer, and Linux Specialist — showcasing projects, labs, certifications, and expertise in threat hunting, SOC operations, and infrastructure security.",
   keywords: [
@@ -41,19 +42,28 @@ export const metadata: Metadata = {
     "DevSecOps",
     "portfolio",
   ],
-  authors: [{ name: "Alex Cipher" }],
+  authors: [{ name: "Tushar Basak", url: "https://tusharbasak.vercel.app/" }],
   openGraph: {
-    title: "Alex Cipher | Cybersecurity Portfolio",
+    title: "Tushar Basak | Cybersecurity Portfolio",
     description: "Cybersecurity Analyst · Network Engineer · Linux Specialist",
-    url: "https://yourportfolio.dev",
+    url: "https://tusharbasak.vercel.app/",
     siteName: "CyberPortfolio",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Tushar Basak — Cybersecurity Portfolio",
+      },
+    ],
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Alex Cipher | Cybersecurity Portfolio",
+    title: "Tushar Basak | Cybersecurity Portfolio",
     description: "Cybersecurity Analyst · Network Engineer · Linux Specialist",
+    images: ["/og.png"],
   },
   robots: {
     index: true,
@@ -64,16 +74,17 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Alex Cipher",
-  url: "https://yourportfolio.dev",
+  name: "Tushar Basak",
+  url: "https://tusharbasak.vercel.app/",
   jobTitle: "Cybersecurity Analyst",
   description:
     "Cybersecurity Analyst, Network Engineer, and Linux Specialist specializing in SOC operations, threat hunting, and infrastructure security.",
   sameAs: [
-    "https://github.com/yourusername",
-    "https://linkedin.com/in/yourusername",
-    "https://app.hackthebox.com/profile/yourid",
-    "https://tryhackme.com/p/yourusername",
+    "https://github.com/tusharbasak97",
+    "https://www.linkedin.com/in/tusharbasak97/",
+    "https://tryhackme.com/p/tusharbasak97",
+    "https://medium.com/@tusharbasak97/",
+    "https://tusharbasak97.github.io/link-in-bio-website-dark/",
   ],
   knowsAbout: [
     "Cybersecurity",
